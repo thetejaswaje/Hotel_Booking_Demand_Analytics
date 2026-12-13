@@ -1,0 +1,15 @@
+hotel,market_segment,bookings,volume_rank
+City Hotel,Online TA,38679,1
+City Hotel,Offline TA/TO,16712,2
+City Hotel,Groups,13959,3
+City Hotel,Direct,6072,4
+City Hotel,Corporate,2977,5
+City Hotel,Complementary,527,6
+City Hotel,Aviation,235,7
+City Hotel,Undefined,2,8
+Resort Hotel,Online TA,17729,1
+Resort Hotel,Offline TA/TO,7470,2
+Resort Hotel,Direct,6510,3
+Resort Hotel,Groups,5832,4
+Resort Hotel,Corporate,2305,5
+Resort Hotel,Complementary,201,6

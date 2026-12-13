@@ -1,0 +1,9 @@
+customer_type,is_repeated_guest,bookings,cancellation_pct
+Transient,0,86455,41.89
+Transient-Party,0,24546,25.01
+Contract,0,4041,30.91
+Transient,1,3021,9.33
+Transient-Party,1,542,45.57
+Group,0,413,12.11
+Group,1,161,4.97
+Contract,1,31,41.94

@@ -1,0 +1,12 @@
+.venv/
+.runtime/
+__pycache__/
+.ipynb_checkpoints/
+reports/bookings.sqlite
+data/hotels.csv
+reports/bookings_clean.csv
+.env
+.env.*
+*.pem
+*.key
+*.pfx
